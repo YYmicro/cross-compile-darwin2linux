@@ -1,0 +1,51 @@
+# 系统和编辑器生成的文件
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+*.bak
+*.tmp
+
+# 编译与构建产物
+*.o
+*.obj
+*.a
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.out
+/build/
+/cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
+build.ninja
+.ninja_deps
+.ninja_log
+
+# 下载的归档文件
+*.tar
+*.tar.*
+*.tgz
+*.tbz2
+*.txz
+*.zip
+
+# 日志和性能训练数据
+*.log
+*.err
+*.profraw
+*.profdata
+*.fdata
+perf.data*
+
+x86_64_sysroot
+instruction.md
+hello*
